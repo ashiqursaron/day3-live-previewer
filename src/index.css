@@ -1,0 +1,136 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: hsl(0, 0%, 0%);
+  color: hsl(284, 72%, 45%);
+  margin: 0;
+  padding: 0;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+
+h1 {
+  color: hsl(284, 72%, 45%);
+  font-size: 2rem;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+
+input[type="text"],
+input[type="number"] {
+  padding: 8px 12px;
+  margin: 5px;
+  border: 1px solid hsl(288, 70%, 33%);
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.3s ease, border-width 0.2s ease;
+  font-size: 14px;
+  background: transparent;
+  color: hsl(284, 72%, 45%);
+
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus {
+  border-color: hsl(284, 100%, 60%);
+  border-width: 2px;
+  box-shadow: 0 0 10px 3px hsl(284, 100%, 60%, 0.5);
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  /* background-color: transparent;
+  width: 14px;
+  height: 14px;
+  cursor: pointer;
+  border-radius: 50%;
+  background-image: linear-gradient(to top, hsl(284, 72%, 45%), hsl(283, 72%, 55%));
+  color: none;
+  opacity: 0.8;
+  transition: all 0.2s ease; */
+}
+
+
+input[type="number"]::-webkit-inner-spin-button:hover,
+input[type="number"]::-webkit-outer-spin-button:hover {
+  opacity: 1;
+  background-color: black;
+}
+
+
+button {
+  background-color: hsl(284, 72%, 45%);
+  color: #000000;
+  font-size: 10px;
+
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+  font-size: 14px;
+  margin-right: 3px;
+}
+
+button:hover {
+  background-color: hsl(281, 53%, 54%);
+  transform: translateY(-1px);
+}
+
+button:active {
+  background-color: hsl(287, 84%, 23%);
+  transform: translateY(0);
+}
+
+
+table {
+  border-collapse: collapse;
+  margin-top: 20px;
+  background-color: #c26bf1;
+  border-radius: 10px;
+  border-color: hsl(0, 0%, 32%);
+  overflow: hidden;
+  box-shadow: 0 4px 10px hsla(275, 50%, 35%, 0.102);
+  min-width: 420px;
+}
+
+th,
+td {
+  padding: 12px 16px;
+  text-align: center;
+  color: #000000;
+}
+
+th {
+  background-color: hwb(268 33% 29%);
+  color: hsl(0, 0%, 0%);
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 14px;
+}
+
+tr:nth-child(even) {
+  background-color: hsl(278, 63%, 59%);
+}
+
+tr:hover {
+  background-color: hwb(282 15% 19%);
+}
+
+
+img {
+  vertical-align: middle;
+}
+
+/* Empty State */
+td[colspan="3"] {
+  color: hsl(0, 0%, 98%);
+  font-style: italic;
+}
